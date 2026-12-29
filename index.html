@@ -20,11 +20,11 @@
     <label for="cid">Client ID</label><input id="cid" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="32 letters and numbers"><p id="cidmsg" class="hint" aria-live="polite"></p></li>
    <li><h2>Log in</h2><button id="login" class="big" disabled>Connect Spotify</button></li>
   </ol></section>
- <section id="s-home" hidden><div class="rec" aria-hidden="true"></div><h1>Vinyl King</h1><button id="scan" class="big">Scan a card</button><p id="outline"></p><button id="pick" class="link">Settings</button></section>
+ <section id="s-home" hidden><div class="rec"><h1 class="name">Vinyl<br>King</h1></div><button id="scan" class="big">Scan a card</button><p id="outline"></p><button id="pick" class="link">Settings</button></section>
  <section id="s-scan" hidden><div class="cam"><video id="video" playsinline muted></video><i></i></div><p>Point the camera at the QR code.</p><button id="cancel" class="link">Cancel</button></section>
  <section id="s-play" hidden><div id="disc" class="rec disc"><button id="toggle" aria-label="Pause"></button></div><p id="time"></p><button id="next" class="big">Next card</button><button id="restart" class="link">Start again</button></section>
  <section id="s-dev" hidden><h1>Settings</h1><h2>Play music on</h2><div id="devs"></div><p class="hint">A TV or speaker with a screen may show the song title, so cover it. Device missing? Open Spotify on it, then refresh.</p><button id="refresh" class="link">Refresh list</button>
-  <button id="share" class="btn">Set up another phone</button><p class="hint">Sends a link with your key, so the other phone only has to log in.</p>
+  <h2>More phones</h2><button id="share" class="btn">Set up another phone</button><p class="hint">Sends a link with your key, so the other phone only has to log in.</p>
   <button id="back" class="big">Done</button><button id="logout" class="link">Log out</button><button id="reset" class="link">Use a different key</button></section>
 </main><p id="msg" role="alert" hidden></p>
 <script src="config.js"></script><script src="cards.js"></script><script src="jsQR.js"></script><script src="scan.js"></script><script src="app.js"></script></body></html>
