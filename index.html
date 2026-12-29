@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ff5a3c"><meta name="robots" content="noindex">
+<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon.png"><link rel="icon" href="icon.png">
+<title>Vinyl King</title><link rel="stylesheet" href="style.css"></head><body>
+<main>
+ <section id="s-setup" hidden>
+  <h1>Connect your Spotify</h1><p>You do this once. You need Spotify Premium.</p>
+  <ol>
+   <li><h2>Make your free key</h2>
+    <p>This button copies the game address and opens the right Spotify page. Log in there if it asks.</p>
+    <a id="open" class="btn fill" href="https://developer.spotify.com/dashboard/create" target="_blank" rel="noopener">Copy address and open Spotify</a>
+    <p><b>On the “Create app” page:</b></p>
+    <dl><dt>App name</dt><dd>type anything</dd><dt>App description</dt><dd>type anything</dd><dt>Website</dt><dd>leave empty</dd><dt>Redirect URI</dt><dd>paste the address, tap <b>Add</b></dd><dt>Last</dt><dd>tick the box, tap <b>Save</b></dd></dl>
+    <p class="hint">Landed on another page after logging in? Come back and tap the button again.</p>
+    <code id="uri"></code><button id="copy" class="link">Copy address again</button></li>
+   <li><h2>Paste your Client ID</h2>
+    <p>After saving, Spotify shows it at the top of the page. Copy it and paste it here. You never need the Client Secret.</p>
+    <label for="cid">Client ID</label><input id="cid" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="32 letters and numbers"><p id="cidmsg" class="hint" aria-live="polite"></p></li>
+   <li><h2>Log in</h2><button id="login" class="big" disabled>Connect Spotify</button></li>
+  </ol></section>
+ <section id="s-home" hidden><div class="rec" aria-hidden="true"></div><h1>Vinyl King</h1><button id="scan" class="big">Scan a card</button><p id="outline"></p><button id="pick" class="link">Settings</button></section>
+ <section id="s-scan" hidden><div class="cam"><video id="video" playsinline muted></video><i></i></div><p>Point the camera at the QR code.</p><button id="cancel" class="link">Cancel</button></section>
+ <section id="s-play" hidden><div id="disc" class="rec disc"><button id="toggle" aria-label="Pause"></button></div><p id="time"></p><button id="next" class="big">Next card</button><button id="restart" class="link">Start again</button></section>
+ <section id="s-dev" hidden><h1>Settings</h1><h2>Play music on</h2><div id="devs"></div><p class="hint">A TV or speaker with a screen may show the song title, so cover it. Device missing? Open Spotify on it, then refresh.</p><button id="refresh" class="link">Refresh list</button>
+  <button id="share" class="btn">Set up another phone</button><p class="hint">Sends a link with your key, so the other phone only has to log in.</p>
+  <button id="back" class="big">Done</button><button id="logout" class="link">Log out</button><button id="reset" class="link">Use a different key</button></section>
+</main><p id="msg" role="alert" hidden></p>
+<script src="config.js"></script><script src="cards.js"></script><script src="jsQR.js"></script><script src="scan.js"></script><script src="app.js"></script></body></html>
